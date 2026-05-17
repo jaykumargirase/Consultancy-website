@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>DevBridge Consultancy — Brand Assets</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #0a0f1e; font-family: 'Segoe UI', Arial, sans-serif; padding: 40px; }
+
+  h2 { color: #64748b; font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+       margin-bottom: 20px; }
+
+  /* ── DARK BANNER ── */
+  .banner-dark {
+    width: 100%; max-width: 1200px; height: 200px;
+    background: linear-gradient(135deg, #0F172A 0%, #0d1f3c 50%, #0F172A 100%);
+    border-radius: 20px;
+    display: flex; align-items: center; justify-content: center; gap: 24px;
+    position: relative; overflow: hidden;
+    margin-bottom: 32px;
+    border: 1px solid rgba(59,130,246,0.15);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+  }
+  .banner-dark::before {
+    content: ''; position: absolute;
+    top: -80px; left: -80px; width: 300px; height: 300px;
+    background: radial-gradient(circle, rgba(59,130,246,0.15), transparent 70%);
+  }
+  .banner-dark::after {
+    content: ''; position: absolute;
+    bottom: -80px; right: -80px; width: 300px; height: 300px;
+    background: radial-gradient(circle, rgba(6,182,212,0.12), transparent 70%);
+  }
+  .logo-wrap { display: flex; align-items: center; gap: 18px; z-index: 1; }
+
+  /* SVG icon inline */
+  .icon { width: 64px; height: 64px; }
+  .brand { display: flex; flex-direction: column; }
+  .brand-name {
+    font-size: 38px; font-weight: 900; line-height: 1;
+    background: linear-gradient(90deg, #3B82F6 0%, #06B6D4 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: -1px;
+  }
+  .brand-name span { -webkit-text-fill-color: #F8FAFC; }
+  .tagline {
+    font-size: 11px; letter-spacing: 3.5px; color: #475569;
+    text-transform: uppercase; margin-top: 4px;
+  }
+  .divider {
+    width: 1px; height: 60px;
+    background: linear-gradient(to bottom, transparent, rgba(99,102,241,0.4), transparent);
+    margin: 0 4px;
+  }
+  .services { display: flex; gap: 12px; flex-wrap: wrap; z-index: 1; }
+  .pill {
+    padding: 6px 14px; border-radius: 50px;
+    background: rgba(59,130,246,0.1); border: 1px solid rgba(59,130,246,0.2);
+    color: #93C5FD; font-size: 12px; font-weight: 500; white-space: nowrap;
+  }
+  .pill:nth-child(2) { background: rgba(6,182,212,0.1); border-color: rgba(6,182,212,0.2); color: #67E8F9; }
+  .pill:nth-child(3) { background: rgba(139,92,246,0.1); border-color: rgba(139,92,246,0.2); color: #C4B5FD; }
+  .pill:nth-child(4) { background: rgba(236,72,153,0.08); border-color: rgba(236,72,153,0.2); color: #F9A8D4; }
+
+  /* ── LIGHT BANNER ── */
+  .banner-light {
+    width: 100%; max-width: 1200px; height: 180px;
+    background: linear-gradient(135deg, #EFF6FF 0%, #F0FEFF 50%, #F5F3FF 100%);
+    border-radius: 20px;
+    display: flex; align-items: center; justify-content: center; gap: 24px;
+    margin-bottom: 32px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 10px 40px rgba(59,130,246,0.08);
+  }
+  .banner-light .brand-name {
+    background: linear-gradient(90deg, #2563EB 0%, #0891B2 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .banner-light .brand-name span { -webkit-text-fill-color: #0F172A; }
+  .banner-light .tagline { color: #94A3B8; }
+  .banner-light .pill { background: rgba(37,99,235,0.06); border-color: rgba(37,99,235,0.15); color: #3B82F6; }
+  .banner-light .pill:nth-child(2) { background: rgba(8,145,178,0.06); border-color: rgba(8,145,178,0.15); color: #0891B2; }
+  .banner-light .pill:nth-child(3) { background: rgba(124,58,237,0.06); border-color: rgba(124,58,237,0.15); color: #7C3AED; }
+  .banner-light .pill:nth-child(4) { background: rgba(219,39,119,0.06); border-color: rgba(219,39,119,0.15); color: #DB2777; }
+
+  /* ── SQUARE LOGO ── */
+  .logos-row { display: flex; gap: 24px; flex-wrap: wrap; margin-bottom: 32px; }
+  .logo-card {
+    width: 180px; height: 180px; border-radius: 28px;
+    display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 12px;
+    background: linear-gradient(145deg, #0F172A, #0d1f3c);
+    border: 1px solid rgba(59,130,246,0.2);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+  }
+  .logo-card-light {
+    width: 180px; height: 180px; border-radius: 28px;
+    display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 12px;
+    background: #F8FAFC; border: 1px solid #E2E8F0;
+    box-shadow: 0 8px 24px rgba(59,130,246,0.1);
+  }
+  .logo-text-dark { font-size: 15px; font-weight: 800; color: #F8FAFC; letter-spacing: -0.3px; }
+  .logo-text-dark span {
+    background: linear-gradient(90deg, #3B82F6, #06B6D4);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  }
+  .logo-text-light { font-size: 15px; font-weight: 800; color: #0F172A; letter-spacing: -0.3px; }
+  .logo-text-light span {
+    background: linear-gradient(90deg, #2563EB, #0891B2);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  }
+  .sub-text { font-size: 8px; letter-spacing: 2.5px; color: #475569; text-transform: uppercase; }
+</style>
+</head>
+<body>
+
+  <h2 style="margin-bottom:32px; color:#3B82F6;">DevBridge Consultancy — Brand Assets</h2>
+
+  <!-- DARK BANNER -->
+  <h2>Dark Banner (1200 × 200)</h2>
+  <div class="banner-dark">
+    <div class="logo-wrap">
+      <svg class="icon" viewBox="0 0 76 76" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3B82F6"/>
+            <stop offset="100%" stop-color="#06B6D4"/>
+          </linearGradient>
+        </defs>
+        <rect x="6" y="30" width="6" height="34" rx="3" fill="url(#g1)"/>
+        <rect x="64" y="30" width="6" height="34" rx="3" fill="url(#g1)"/>
+        <path d="M12 44 Q38 12 64 44" stroke="url(#g1)" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+        <line x1="6" y1="52" x2="70" y2="52" stroke="url(#g1)" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="12" cy="44" r="4.5" fill="#3B82F6"/>
+        <circle cx="38" cy="20" r="5" fill="#06B6D4"/>
+        <circle cx="64" cy="44" r="4.5" fill="#3B82F6"/>
+      </svg>
+      <div class="brand">
+        <div class="brand-name">Dev<span>Bridge</span></div>
+        <div class="tagline">Consultancy</div>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="services">
+      <span class="pill">AI Solutions</span>
+      <span class="pill">Cloud & DevOps</span>
+      <span class="pill">Enterprise Software</span>
+      <span class="pill">Digital Transformation</span>
+    </div>
+  </div>
+
+  <!-- LIGHT BANNER -->
+  <h2>Light Banner (1200 × 180)</h2>
+  <div class="banner-light">
+    <div class="logo-wrap">
+      <svg class="icon" viewBox="0 0 76 76" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#2563EB"/>
+            <stop offset="100%" stop-color="#0891B2"/>
+          </linearGradient>
+        </defs>
+        <rect x="6" y="30" width="6" height="34" rx="3" fill="url(#g2)"/>
+        <rect x="64" y="30" width="6" height="34" rx="3" fill="url(#g2)"/>
+        <path d="M12 44 Q38 12 64 44" stroke="url(#g2)" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+        <line x1="6" y1="52" x2="70" y2="52" stroke="url(#g2)" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="12" cy="44" r="4.5" fill="#2563EB"/>
+        <circle cx="38" cy="20" r="5" fill="#0891B2"/>
+        <circle cx="64" cy="44" r="4.5" fill="#2563EB"/>
+      </svg>
+      <div class="brand">
+        <div class="brand-name">Dev<span>Bridge</span></div>
+        <div class="tagline">Consultancy</div>
+      </div>
+    </div>
+    <div class="divider" style="background: linear-gradient(to bottom, transparent, rgba(37,99,235,0.25), transparent);"></div>
+    <div class="services">
+      <span class="pill">AI Solutions</span>
+      <span class="pill">Cloud & DevOps</span>
+      <span class="pill">Enterprise Software</span>
+      <span class="pill">Digital Transformation</span>
+    </div>
+  </div>
+
+  <!-- SQUARE LOGOS -->
+  <h2>Logo Variants</h2>
+  <div class="logos-row">
+    <div class="logo-card">
+      <svg width="56" height="56" viewBox="0 0 76 76" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3B82F6"/>
+            <stop offset="100%" stop-color="#06B6D4"/>
+          </linearGradient>
+        </defs>
+        <rect x="6" y="30" width="6" height="34" rx="3" fill="url(#g3)"/>
+        <rect x="64" y="30" width="6" height="34" rx="3" fill="url(#g3)"/>
+        <path d="M12 44 Q38 12 64 44" stroke="url(#g3)" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+        <line x1="6" y1="52" x2="70" y2="52" stroke="url(#g3)" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="12" cy="44" r="4.5" fill="#3B82F6"/>
+        <circle cx="38" cy="20" r="5" fill="#06B6D4"/>
+        <circle cx="64" cy="44" r="4.5" fill="#3B82F6"/>
+      </svg>
+      <div class="logo-text-dark"><span>Dev</span>Bridge</div>
+      <div class="sub-text">Consultancy</div>
+    </div>
+
+    <div class="logo-card-light">
+      <svg width="56" height="56" viewBox="0 0 76 76" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#2563EB"/>
+            <stop offset="100%" stop-color="#0891B2"/>
+          </linearGradient>
+        </defs>
+        <rect x="6" y="30" width="6" height="34" rx="3" fill="url(#g4)"/>
+        <rect x="64" y="30" width="6" height="34" rx="3" fill="url(#g4)"/>
+        <path d="M12 44 Q38 12 64 44" stroke="url(#g4)" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+        <line x1="6" y1="52" x2="70" y2="52" stroke="url(#g4)" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="12" cy="44" r="4.5" fill="#2563EB"/>
+        <circle cx="38" cy="20" r="5" fill="#0891B2"/>
+        <circle cx="64" cy="44" r="4.5" fill="#2563EB"/>
+      </svg>
+      <div class="logo-text-light"><span>Dev</span>Bridge</div>
+      <div class="sub-text" style="color:#94A3B8;">Consultancy</div>
+    </div>
+
+    <!-- Gradient card -->
+    <div style="width:180px; height:180px; border-radius:28px; background: linear-gradient(135deg, #1e3a8a, #0e7490); display:flex; align-items:center; justify-content:center; flex-direction:column; gap:12px; box-shadow:0 20px 40px rgba(14,116,144,0.3);">
+      <svg width="56" height="56" viewBox="0 0 76 76" xmlns="http://www.w3.org/2000/svg">
+        <rect x="6" y="30" width="6" height="34" rx="3" fill="white" opacity="0.9"/>
+        <rect x="64" y="30" width="6" height="34" rx="3" fill="white" opacity="0.9"/>
+        <path d="M12 44 Q38 12 64 44" stroke="white" stroke-width="4.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+        <line x1="6" y1="52" x2="70" y2="52" stroke="white" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+        <circle cx="12" cy="44" r="4.5" fill="white"/>
+        <circle cx="38" cy="20" r="5" fill="rgba(255,255,255,0.7)"/>
+        <circle cx="64" cy="44" r="4.5" fill="white"/>
+      </svg>
+      <div style="font-size:15px; font-weight:800; color:white; letter-spacing:-0.3px;">DevBridge</div>
+      <div style="font-size:8px; letter-spacing:2.5px; color:rgba(255,255,255,0.6); text-transform:uppercase;">Consultancy</div>
+    </div>
+  </div>
+
+  <p style="color:#334155; font-size:12px; margin-top:8px;">
+    Files saved: <code style="color:#3B82F6;">public/devbridge-logo.svg</code> &nbsp;|&nbsp;
+    <code style="color:#3B82F6;">public/devbridge-banner.html</code>
+  </p>
+
+</body>
+</html>

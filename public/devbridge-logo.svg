@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 180" width="780" height="180">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="g-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060D1F"/>
+      <stop offset="100%" stop-color="#0E0B22"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="780" height="180" fill="url(#g-bg)" rx="18"/>
+
+  <!-- ── BRIDGE ICON (left side, 130x130 area at x=18,y=25) ── -->
+  <!-- Left tower cap -->
+  <rect x="41" y="57" width="11" height="4" fill="url(#g1)" rx="1.5" filter="url(#glow)"/>
+  <!-- Left tower body -->
+  <rect x="44" y="61" width="6" height="52" fill="url(#g1)" rx="1.5" filter="url(#glow)"/>
+  <!-- Right tower cap -->
+  <rect x="114" y="57" width="11" height="4" fill="url(#g1)" rx="1.5" filter="url(#glow)"/>
+  <!-- Right tower body -->
+  <rect x="116" y="61" width="6" height="52" fill="url(#g1)" rx="1.5" filter="url(#glow)"/>
+  <!-- Main cable arc -->
+  <path d="M 47 62 Q 83 41 119 62" stroke="url(#g1)" stroke-width="2.5" fill="none" stroke-linecap="round" filter="url(#glow)"/>
+  <!-- Hanging cables -->
+  <line x1="59"  y1="56" x2="59"  y2="110" stroke="#3B82F6" stroke-width="1.2" opacity="0.7"/>
+  <line x1="70"  y1="51" x2="70"  y2="110" stroke="#3B82F6" stroke-width="1.2" opacity="0.7"/>
+  <line x1="83"  y1="49" x2="83"  y2="110" stroke="#06B6D4" stroke-width="1.2" opacity="0.7"/>
+  <line x1="96"  y1="51" x2="96"  y2="110" stroke="#06B6D4" stroke-width="1.2" opacity="0.7"/>
+  <line x1="107" y1="56" x2="107" y2="110" stroke="#06B6D4" stroke-width="1.2" opacity="0.7"/>
+  <!-- Deck -->
+  <rect x="37" y="110" width="92" height="4" fill="url(#g1)" rx="2" filter="url(#glow)"/>
+
+  <!-- ── TEXT ── -->
+  <text x="152" y="107" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="68" fill="url(#g1)">Dev</text>
+  <text x="278" y="107" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="68" fill="#FFFFFF">Bridge</text>
+
+  <!-- Pulse dot -->
+  <circle cx="757" cy="78" r="6" fill="#06B6D4">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Tagline -->
+  <text x="152" y="136" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#64748B" letter-spacing="3">CONSULTANCY</text>
+</svg>

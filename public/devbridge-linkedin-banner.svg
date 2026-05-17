@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1584 396" width="1584" height="396">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04091A"/>
+      <stop offset="60%" stop-color="#080F1E"/>
+      <stop offset="100%" stop-color="#0D0A20"/>
+    </linearGradient>
+    <linearGradient id="brand-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glow-soft">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1584" height="396" fill="url(#bg-grad)"/>
+
+  <!-- Ambient purple glow top-right -->
+  <ellipse cx="1350" cy="80" rx="400" ry="250" fill="#8B5CF6" opacity="0.10"/>
+  <!-- Ambient blue glow bottom-left -->
+  <ellipse cx="220" cy="320" rx="350" ry="200" fill="#3B82F6" opacity="0.10"/>
+
+  <!-- Subtle grid lines -->
+  <g opacity="0.04" stroke="#3B82F6" stroke-width="1">
+    <line x1="0" y1="66" x2="1584" y2="66"/>
+    <line x1="0" y1="132" x2="1584" y2="132"/>
+    <line x1="0" y1="198" x2="1584" y2="198"/>
+    <line x1="0" y1="264" x2="1584" y2="264"/>
+    <line x1="0" y1="330" x2="1584" y2="330"/>
+    <line x1="264" y1="0" x2="264" y2="396"/>
+    <line x1="528" y1="0" x2="528" y2="396"/>
+    <line x1="792" y1="0" x2="792" y2="396"/>
+    <line x1="1056" y1="0" x2="1056" y2="396"/>
+    <line x1="1320" y1="0" x2="1320" y2="396"/>
+  </g>
+
+  <!-- Decorative network dots (right side) -->
+  <g filter="url(#glow-soft)">
+    <circle cx="1300" cy="80"  r="4" fill="#3B82F6" opacity="0.7"/>
+    <circle cx="1420" cy="60"  r="3" fill="#06B6D4" opacity="0.6"/>
+    <circle cx="1500" cy="120" r="5" fill="#8B5CF6" opacity="0.6"/>
+    <circle cx="1380" cy="160" r="3" fill="#3B82F6" opacity="0.5"/>
+    <circle cx="1260" cy="190" r="4" fill="#06B6D4" opacity="0.6"/>
+    <circle cx="1450" cy="220" r="3" fill="#3B82F6" opacity="0.5"/>
+    <circle cx="1530" cy="270" r="4" fill="#8B5CF6" opacity="0.5"/>
+    <circle cx="1340" cy="300" r="3" fill="#06B6D4" opacity="0.6"/>
+    <circle cx="1480" cy="340" r="4" fill="#3B82F6" opacity="0.5"/>
+    <!-- Lines connecting dots -->
+    <line x1="1300" y1="80"  x2="1420" y2="60"  stroke="#3B82F6" stroke-width="1" opacity="0.25"/>
+    <line x1="1420" y1="60"  x2="1500" y2="120" stroke="#06B6D4" stroke-width="1" opacity="0.25"/>
+    <line x1="1300" y1="80"  x2="1260" y2="190" stroke="#3B82F6" stroke-width="1" opacity="0.25"/>
+    <line x1="1380" y1="160" x2="1260" y2="190" stroke="#3B82F6" stroke-width="1" opacity="0.25"/>
+    <line x1="1380" y1="160" x2="1450" y2="220" stroke="#06B6D4" stroke-width="1" opacity="0.25"/>
+    <line x1="1500" y1="120" x2="1450" y2="220" stroke="#8B5CF6" stroke-width="1" opacity="0.25"/>
+    <line x1="1450" y1="220" x2="1530" y2="270" stroke="#3B82F6" stroke-width="1" opacity="0.25"/>
+    <line x1="1260" y1="190" x2="1340" y2="300" stroke="#06B6D4" stroke-width="1" opacity="0.25"/>
+    <line x1="1530" y1="270" x2="1480" y2="340" stroke="#8B5CF6" stroke-width="1" opacity="0.25"/>
+    <line x1="1340" y1="300" x2="1480" y2="340" stroke="#3B82F6" stroke-width="1" opacity="0.25"/>
+  </g>
+
+  <!-- ── BRIDGE ICON (centered-left area) ── -->
+  <!-- Scale: 200x200 area at x=200, y=98 -->
+  <!-- Left tower cap -->
+  <rect x="202" y="116" width="22" height="8"  fill="url(#brand-grad)" rx="3" filter="url(#glow)"/>
+  <rect x="207" y="124" width="12" height="104" fill="url(#brand-grad)" rx="3" filter="url(#glow)"/>
+  <!-- Right tower cap -->
+  <rect x="376" y="116" width="22" height="8"  fill="url(#brand-grad)" rx="3" filter="url(#glow)"/>
+  <rect x="381" y="124" width="12" height="104" fill="url(#brand-grad)" rx="3" filter="url(#glow)"/>
+  <!-- Cable arc -->
+  <path d="M 213 138 Q 300 88 387 138" stroke="url(#brand-grad)" stroke-width="5" fill="none" stroke-linecap="round" filter="url(#glow)"/>
+  <!-- Hanging cables -->
+  <line x1="237" y1="123" x2="237" y2="222" stroke="#3B82F6" stroke-width="2.5" opacity="0.65"/>
+  <line x1="262" y1="110" x2="262" y2="222" stroke="#3B82F6" stroke-width="2.5" opacity="0.65"/>
+  <line x1="300" y1="106" x2="300" y2="222" stroke="#06B6D4" stroke-width="2.5" opacity="0.65"/>
+  <line x1="338" y1="110" x2="338" y2="222" stroke="#06B6D4" stroke-width="2.5" opacity="0.65"/>
+  <line x1="363" y1="123" x2="363" y2="222" stroke="#06B6D4" stroke-width="2.5" opacity="0.65"/>
+  <!-- Deck -->
+  <rect x="190" y="222" width="220" height="8" fill="url(#brand-grad)" rx="4" filter="url(#glow)"/>
+
+  <!-- ── BRAND TEXT ── -->
+  <text x="440" y="210" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="110" fill="url(#brand-grad)">Dev</text>
+  <text x="665" y="210" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="110" fill="#FFFFFF">Bridge</text>
+
+  <!-- Pulse dot after Bridge -->
+  <circle cx="1218" cy="158" r="8" fill="#06B6D4">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Divider line -->
+  <line x1="440" y1="230" x2="1215" y2="230" stroke="url(#brand-grad)" stroke-width="1.5" opacity="0.4"/>
+
+  <!-- Tagline -->
+  <text x="440" y="268" font-family="Arial, sans-serif" font-weight="400" font-size="22" fill="#64748B" letter-spacing="5">IT STAFFING  &amp;  RECRUITMENT SPECIALISTS</text>
+
+  <!-- Contact info row -->
+  <text x="440" y="315" font-family="Arial, sans-serif" font-weight="400" font-size="18" fill="#475569">devbridgeconsultancy@gmail.com</text>
+  <text x="830" y="315" font-family="Arial, sans-serif" font-weight="400" font-size="18" fill="#475569">|</text>
+  <text x="855" y="315" font-family="Arial, sans-serif" font-weight="400" font-size="18" fill="#475569">+91 76201 03647</text>
+  <text x="1060" y="315" font-family="Arial, sans-serif" font-weight="400" font-size="18" fill="#475569">|</text>
+  <text x="1085" y="315" font-family="Arial, sans-serif" font-weight="400" font-size="18" fill="#475569">Ahmedabad, India</text>
+
+  <!-- Bottom accent line -->
+  <rect x="0" y="388" width="1584" height="8" fill="url(#brand-grad)" opacity="0.6"/>
+</svg>
